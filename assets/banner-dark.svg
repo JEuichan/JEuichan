@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="정의찬 JEuichan">
+  <rect width="1200" height="220" rx="16" fill="#161b22"/>
+  <rect x="48" y="60" width="6" height="100" rx="3" fill="#3fb950"/>
+  <text x="80" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#f0f6fc">정의찬 <tspan font-weight="400" fill="#9198a1">JEuichan</tspan></text>
+  <text x="80" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#9198a1">제품을 기획하고 끝까지 내보냅니다 · AX · PM · 데스크톱 컴패니언</text>
+</svg>

@@ -1,84 +1,41 @@
 <p align="center">
-  <img
-    src="./assets/profile-hero.png"
-    width="100%"
-    alt="A cozy pixel-art studio with a cat, a developer desk, and creative tools"
-  />
+  <img src="assets/banner-light.svg#gh-light-mode-only" width="100%" alt="정의찬 JEuichan" />
+  <img src="assets/banner-dark.svg#gh-dark-mode-only" width="100%" alt="정의찬 JEuichan" />
 </p>
 
-<h1 align="center">JEuichan</h1>
+### 안녕하세요
 
-<p align="center">
-  <strong>Ideas, shipped fast.</strong><br />
-  <sub>기획서로 끝내지 않고, 일단 만들어서 확인합니다.</sub>
-</p>
+부산대학교 정보컴퓨터공학부에서 공부하는 **정의찬**입니다.
+무엇을 만들지 정하고, 범위를 자르고, 끝까지 내보내는 일을 좋아합니다. 게임도 하나의 서비스라고 생각해서 기획·개발·출시를 한 번에 봅니다.
+AI 도구를 제품과 일하는 방식에 넣는 쪽(AX)과 제품을 책임지는 쪽(PM)으로 가고 싶습니다.
 
-<p align="center">
-  <a href="#hello">Hello</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#currently">Currently</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#selected-work">Selected work</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#toolbox">Toolbox</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#connect">Connect</a>
-</p>
-
-<br />
-
-## Hello
-
-부산대학교 **정보컴퓨터공학부**에서 공부하고 있는 정의찬입니다.
-
-아이디어가 생기면 기획서를 길게 쓰기보다 **일단 만들어서 확인하는 쪽**을 택합니다. 2026년 7월부터 데스크탑 앱·웹·게임을 10여 개 만들었고, 그 과정에서 **AI를 기획·에셋 생성·구현까지 파이프라인 전체에 붙여 쓰는 방법**을 익혔습니다.
-
-혼자 또는 소수로 감당할 수 있는 범위를 넓히는 일, 그리고 **무엇을 만들지 정하고 끝까지 밀고 가는 일**에 관심이 있습니다.
-
-## Currently
-
-- 🐾 데스크탑 컴패니언 앱 **두 개를 동시에** 개발 중 — `animalbar` · `PokeDesk`
-- 🚀 **AI/SW 마에스트로** 과정 참여 중 (한국정보산업연합회)
-- 🧭 게임 외 **서비스·해커톤 프로젝트**로 범위를 넓히는 중
-
-## Selected work
-
-### [animalbar](https://github.com/daeungchan/animalbar-releases) · 데스크탑 픽셀 동물 목장
-
-바탕화면에서 동물을 모으고 키우는 데스크탑 컴패니언 앱. 기획부터 아트·구현·배포까지 직접 맡았습니다.
-
-`기획 · 개발 · 아트` &nbsp;·&nbsp; `C# · Unity 6` &nbsp;·&nbsp; `2026`
-
-- 소스 저장소는 팀 정책상 비공개이며, [배포 저장소](https://github.com/daeungchan/animalbar-releases)에서 README와 릴리스를 확인할 수 있습니다
-- AI 생성 파이프라인으로 픽셀 에셋을 제작
-
-### [PokeDesk](https://github.com/anjihong/PokeDesk) · 크로스플랫폼 데스크탑 펫
-
-투명 오버레이 창에 애니메이션 스프라이트를 띄우고 키 입력·클릭에 반응하는 데스크탑 펫. **3인 팀 프로젝트**입니다.
-
-`macOS 이식 담당` &nbsp;·&nbsp; `C# · Avalonia 11 · .NET 10 · SkiaSharp` &nbsp;·&nbsp; `2026 · 개발 진행 중`
-
-- **macOS 지원**을 담당 — 플랫폼별 전역 입력 후킹과 권한 처리를 연결
-- Windows 전용(WPF) 빌드를 Avalonia로 전환해 양 플랫폼이 같은 화면·픽셀 UI를 공유하도록 작업 중 (`window_dev` 브랜치)
-- 진화 연출 동기화, 도감 세대 탭 등 기능 단위로 이슈를 나눠 진행
-
-<br />
-
-**More** &nbsp; [`hypoloop`](https://github.com/28-hypoloop/hypoloop) · [`daily-assistant-langgraph`](https://github.com/JEuichan/daily-assistant-langgraph) · [`ai-learning-app`](https://github.com/JEuichan/ai-learning-app)
-
-## Toolbox
+#### 🛠️ 지금 하는 일
 
 | | |
 |---|---|
-| **Languages** | `C#` · `Python` · `TypeScript` · `JavaScript` · `C++` · `C` |
-| **Desktop · Game** | `Unity 6` · `Avalonia` · `.NET 10` |
-| **Backend · Cloud** | `Supabase` · `AWS S3` · `Steam Cloud` |
-| **AI** | `Claude` · `Codex` · `LangGraph` · 이미지 생성 기반 에셋 파이프라인 |
+| **만드는 중** | [animalbar](https://store.steampowered.com/app/5494790/AnimalBar/) 본편 · Manta |
+| **내보낸 것** | animalbar 데모 ([Steam](https://store.steampowered.com/app/5494790/AnimalBar/) · [animal-bar.com](https://animal-bar.com/)) |
+| **같이 하는 것** | [PokeDesk](https://github.com/anjihong/PokeDesk) macOS 지원 |
+| **과정** | AI/SW 마에스트로 연수생 (2026.05 ~) |
 
-## Connect
+#### 📦 프로젝트
 
-- GitHub — [@JEuichan](https://github.com/JEuichan)
-- Email — wjddmlcks22@gmail.com
+| 프로젝트 | 상태 | 무엇 | 내가 한 일 |
+|---|---|---|---|
+| **animalbar 데모** <br> [Steam](https://store.steampowered.com/app/5494790/AnimalBar/) · [웹 데모](https://animal-bar.com/) · [릴리스](https://github.com/daeungchan/animalbar-releases/releases) | 출시 | 데스크탑에서 함께 사는 픽셀 동물 목장. 타이핑하고 클릭하면 재화가 떨어지고 화면 아래 동물들이 주워 모은다. macOS · Windows, Unity 6 · C#, 3인 팀 | 기획·PM. MVP 범위를 동물 48종 × 3상태, 배경 6종으로 잘라 데모까지. 테스터 피드백을 묶어 반영(v0.1.5), 인게임 피드백 기능. Windows 지원·배경 시스템·영어 지원·수면 상태 개발, 수면 스프라이트 48종 |
+| **animalbar 본편** | 개발 중 | 데모 반응을 반영한 정식 버전. Steam 정식 출시 준비 | 기획·PM. 데모에서 받은 피드백을 다음 범위로 정리하고 우선순위를 정하는 일 |
+| **PokeDesk** <br> [저장소](https://github.com/anjihong/PokeDesk) · [작업 브랜치](https://github.com/anjihong/PokeDesk/tree/window_dev) | 개발 중 | 투명 오버레이 창에서 포켓몬을 키우는 팬게임 데스크톱 펫. 3인 팀, 중간 합류 | macOS 지원 담당. Windows 전용 WPF 빌드를 Avalonia 11 · .NET 10으로 전환해 양 플랫폼이 같은 화면을 쓰게 하고, 플랫폼별 전역 입력 후킹과 권한 처리를 연결. 진화 연출 동기화 등 본편 기능을 하나씩 이식 |
+| **Manta** <br> 비공개 | 개발 중 | 폰과 데스크톱을 AI 에이전트로 조작하는 TypeScript 모노레포. 폰 제어 에이전트 앱, Claude Code를 돌리는 터미널 앱, 세션을 관리하는 데스크톱 앱 | 1인 개발. 설계부터 시뮬레이터·에뮬레이터 e2e 평가까지 |
 
-<br />
+#### 🧰 툴박스
 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="" />
-  <sub>Thanks for stopping by.</sub>
-</p>
+| | |
+|---|---|
+| **언어** | Python · C# · C++ · C |
+| **플랫폼** | Unity · Supabase · AWS S3 |
+| **AI** | Claude Code · Codex · LangGraph |
+
+#### 🔗 링크
+
+- 포트폴리오 사이트: [jeuichan.github.io](https://jeuichan.github.io/)
+- 포트폴리오 저장소(프로젝트 상세, 인턴십 작업 정리): [JEuichan/portfolio](https://github.com/JEuichan/portfolio)
